@@ -1,0 +1,4 @@
+<Solution>
+  <Project Path="../THMChatbotPortal/THMChatbotPortal.csproj" Id="6f9595ff-b2f9-4565-8c25-605790a7eaff" />
+  <Project Path="THM.Middleware.csproj" />
+</Solution>
